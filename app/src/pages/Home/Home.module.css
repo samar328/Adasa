@@ -1,0 +1,15 @@
+.text-orange-custom {
+  color: #f95700 !important;
+}
+.section-title {
+  font-size: 360px; 
+  line-height: 1.1;
+  font-weight: 900;
+  color: #ffffff;
+}
+
+@media (min-width: 768px) {
+  .section-title {
+    font-size: 3.75rem; 
+  }
+}

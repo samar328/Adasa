@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+.text-orange-custom {
+  color: #f95700 !important;
+}
+.section-title {
+  font-size: 500px; 
+  line-height: 1.1;
+  font-weight: 900;
+  color: #ffffff;
+}
+
+@media (min-width: 768px) {
+  .section-title {
+    font-size: 3.75rem; 
+  }
+}
+
+
+a {
+  color: inherit !important;
+  text-decoration: none !important;
+}
+
+body {
+  background-color: #0c0c0e !important;
+  color: #ffffff;
+  direction: rtl;
+}
+
+img{
+max-width:100%;
+display:block;
+}
+
+button{
+cursor:pointer;
+}
+
